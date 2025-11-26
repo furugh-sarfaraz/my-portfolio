@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تماس با من</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
+</head>
+<body>
+
+    <!-- بخش هدر سایت: شامل عنوان و منو -->
+    <header>
+        <h1>تماس با من</h1>
+        <nav>
+            <!-- منو برای صفحات مختلف -->
+            <a href="index.html">خانه</a>
+            <a href="about.html">درباره من</a>
+            <a href="projects.html">نمونه کارهای من</a>
+            <a href="contact.html">تماس با من</a>
+        </nav>
+    </header>
+
+    <!-- ==========================
+         بخش اصلی تماس با من
+         شامل تصویر و فرم تماس
+    =========================== -->
+    <div class="contact-container">
+        <section class="content contact-layout">
+            
+            <!-- تصویر کنار فرم تماس -->
+            <div class="contact-image"></div>
+
+            <!-- فرم تماس -->
+            <div class="form-container">
+                <h2>با من تماس بگیرید</h2>
+                <form action="#" method="post">
+                    <!-- فیلد نام -->
+                    <label for="name">نام:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <!-- فیلد ایمیل -->
+                    <label for="email">ایمیل:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <!-- فیلد پیام -->
+                    <label for="message">پیام:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <!-- دکمه ارسال -->
+                    <button type="submit" class="btn">ارسال</button>
+                </form>
+
+                <!-- نمایش ایمیل زیر فرم -->
+                <p><strong>ایمیل من:</strong> 
+                   <a href="mailto:furughsarfaraz710@gmail.com">furughsarfaraz710@gmail.com</a>
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================
+         فوتر سایت (پایین همه صفحات)
+         شامل آیکون‌های شبکه‌های اجتماعی
+    =========================== -->
+    <footer class="main-footer">
+        <div class="footer-icons">
+            <!-- لینک به تلگرام -->
+            <a href="https://t.me/mprarise" target="_blank">
+                <img src="./assets/icons/telegram icon.png" alt="تلگرام">
+            </a>
+
+            <!-- لینک به اینستاگرام -->
+            <a href="https://www.instagram.com/forugh_sr" target="_blank">
+                <img src="./assets/icons/insta icon.png" alt="اینستاگرام">
+            </a>
+
+            <!-- لینک به گیت‌هاب -->
+            <a href="https://github.com/furugh-sarfaraz" target="_blank">
+                <img src="./assets/icons/git icon.png" alt="گیت هاب">
+            </a>
+        </div>
+        <p>مرا در شبکه های اجتماعی دنبال کنید</p>
+        <p>شماره تماس 09367819218</p>
+    </footer>
+
+</body>
+</html>
